@@ -1,0 +1,11 @@
+services:
+  archive:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - archive-data:/data
+      - model-cache:/root/.cache/huggingface
+volumes:
+  archive-data:
+  model-cache:
